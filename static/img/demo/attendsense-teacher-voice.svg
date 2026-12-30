@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Outfit, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <linearGradient id="micGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="50%" stop-color="#7c4dff"/>
+      <stop offset="100%" stop-color="#EB459E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#5865F2" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="180" cy="170" r="140" fill="#7c4dff" opacity="0.06"/>
+  <circle cx="1040" cy="640" r="170" fill="#EB459E" opacity="0.06"/>
+
+  <!-- Main Card -->
+  <g transform="translate(115, 85)" filter="url(#cardShadow)">
+    <rect width="970" height="630" rx="36" fill="#ffffff"/>
+
+    <!-- Header -->
+    <text x="58" y="66" font-size="26" font-weight="800" fill="#1e293b">Sequential Voice Roll-Call</text>
+    <text x="58" y="96" font-size="16" fill="#64748b">Real-time biometric audio matching • AttendSense VoiceID</text>
+    <rect x="758" y="42" width="154" height="42" rx="21" fill="#EB459E" opacity="0.12"/>
+    <circle cx="784" cy="63" r="6" fill="#EB459E"/>
+    <text x="800" y="69" font-size="15" font-weight="700" fill="#be185d">Listening…</text>
+
+    <!-- Waveform Stage -->
+    <rect x="58" y="132" width="854" height="292" rx="28" fill="#f8faff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+    <!-- Concentric Rings -->
+    <circle cx="485" cy="278" r="122" fill="#7c4dff" opacity="0.06"/>
+    <circle cx="485" cy="278" r="96" fill="#5865F2" opacity="0.1"/>
+
+    <!-- Left Waveform Bars -->
+    <g fill="url(#waveGrad)">
+      <rect x="118" y="256" width="12" height="44" rx="6" opacity="0.5"/>
+      <rect x="142" y="232" width="12" height="92" rx="6" opacity="0.7"/>
+      <rect x="166" y="206" width="12" height="144" rx="6"/>
+      <rect x="190" y="242" width="12" height="72" rx="6" opacity="0.8"/>
+      <rect x="214" y="190" width="12" height="176" rx="6"/>
+      <rect x="238" y="220" width="12" height="116" rx="6" opacity="0.85"/>
+      <rect x="262" y="248" width="12" height="60" rx="6" opacity="0.6"/>
+      <rect x="286" y="202" width="12" height="152" rx="6"/>
+      <rect x="310" y="228" width="12" height="100" rx="6" opacity="0.85"/>
+      <rect x="334" y="252" width="12" height="52" rx="6" opacity="0.65"/>
+      <rect x="358" y="216" width="12" height="124" rx="6" opacity="0.9"/>
+    </g>
+
+    <!-- Right Waveform Bars -->
+    <g fill="url(#waveGrad)">
+      <rect x="600" y="218" width="12" height="120" rx="6" opacity="0.9"/>
+      <rect x="624" y="246" width="12" height="64" rx="6" opacity="0.65"/>
+      <rect x="648" y="200" width="12" height="156" rx="6"/>
+      <rect x="672" y="230" width="12" height="96" rx="6" opacity="0.85"/>
+      <rect x="696" y="252" width="12" height="52" rx="6" opacity="0.6"/>
+      <rect x="720" y="214" width="12" height="128" rx="6" opacity="0.9"/>
+      <rect x="744" y="186" width="12" height="184" rx="6"/>
+      <rect x="768" y="238" width="12" height="80" rx="6" opacity="0.8"/>
+      <rect x="792" y="210" width="12" height="136" rx="6"/>
+      <rect x="816" y="236" width="12" height="84" rx="6" opacity="0.7"/>
+      <rect x="840" y="258" width="12" height="40" rx="6" opacity="0.5"/>
+    </g>
+
+    <!-- Center Microphone Button -->
+    <circle cx="485" cy="278" r="70" fill="url(#micGrad)"/>
+    <g transform="translate(461, 246)">
+      <rect x="12" y="2" width="24" height="38" rx="12" fill="#ffffff"/>
+      <path d="M4 32 C4 44 13 52 24 52 C35 52 44 44 44 32" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="24" y1="52" x2="24" y2="62" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="14" y1="62" x2="34" y2="62" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Voice Status Label -->
+    <text x="485" y="400" text-anchor="middle" font-size="15" font-weight="600" fill="#5865F2">“Present” — Voice signature verified in 180ms</text>
+
+    <!-- Verified Student Chips Row -->
+    <g transform="translate(58, 466)">
+      <!-- Chip 1 -->
+      <rect width="268" height="106" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+      <circle cx="46" cy="53" r="26" fill="#5865F2" opacity="0.14"/>
+      <text x="46" y="60" text-anchor="middle" font-size="20" font-weight="800" fill="#5865F2">A</text>
+      <text x="88" y="44" font-size="16" font-weight="700" fill="#1e293b">Student #01</text>
+      <text x="88" y="66" font-size="13" fill="#64748b">Match: 98.2%</text>
+      <rect x="88" y="76" width="110" height="7" rx="3.5" fill="#e2e8f0"/>
+      <rect x="88" y="76" width="104" height="7" rx="3.5" fill="#4BB786"/>
+      <circle cx="234" cy="53" r="16" fill="#4BB786"/>
+      <path d="M227 53 L232 58 L241 48" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Chip 2 -->
+      <g transform="translate(293, 0)">
+        <rect width="268" height="106" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="46" cy="53" r="26" fill="#7c4dff" opacity="0.14"/>
+        <text x="46" y="60" text-anchor="middle" font-size="20" font-weight="800" fill="#7c4dff">R</text>
+        <text x="88" y="44" font-size="16" font-weight="700" fill="#1e293b">Student #02</text>
+        <text x="88" y="66" font-size="13" fill="#64748b">Match: 96.7%</text>
+        <rect x="88" y="76" width="110" height="7" rx="3.5" fill="#e2e8f0"/>
+        <rect x="88" y="76" width="99" height="7" rx="3.5" fill="#4BB786"/>
+        <circle cx="234" cy="53" r="16" fill="#4BB786"/>
+        <path d="M227 53 L232 58 L241 48" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Chip 3 -->
+      <g transform="translate(586, 0)">
+        <rect width="268" height="106" rx="22" fill="#ffffff" stroke="#5865F2" stroke-width="2.5"/>
+        <circle cx="46" cy="53" r="26" fill="#EB459E" opacity="0.14"/>
+        <text x="46" y="60" text-anchor="middle" font-size="20" font-weight="800" fill="#EB459E">M</text>
+        <text x="88" y="44" font-size="16" font-weight="700" fill="#1e293b">Student #03</text>
+        <text x="88" y="66" font-size="13" fill="#5865F2" font-weight="600">Speaking now…</text>
+        <rect x="88" y="76" width="110" height="7" rx="3.5" fill="#e2e8f0"/>
+        <rect x="88" y="76" width="68" height="7" rx="3.5" fill="#5865F2"/>
+        <circle cx="234" cy="53" r="16" fill="#5865F2" opacity="0.14"/>
+        <circle cx="234" cy="53" r="6" fill="#5865F2"/>
+      </g>
+    </g>
+  </g>
+</svg>

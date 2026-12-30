@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Outfit, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4ff"/>
+      <stop offset="100%" stop-color="#e8edff"/>
+    </linearGradient>
+    <linearGradient id="chartArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4BB786" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#4BB786" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#3b49df" flood-opacity="0.12"/>
+    </filter>
+    <filter id="miniShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#1e293b" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="140" cy="140" r="140" fill="#4BB786" opacity="0.06"/>
+  <circle cx="1080" cy="650" r="160" fill="#5865F2" opacity="0.07"/>
+
+  <!-- Main Records Card -->
+  <g transform="translate(95, 85)" filter="url(#cardShadow)">
+    <rect width="1010" height="620" rx="34" fill="#ffffff"/>
+
+    <!-- Top Toolbar -->
+    <text x="48" y="62" font-size="25" font-weight="800" fill="#1e293b">Attendance Records</text>
+    <text x="48" y="88" font-size="14" fill="#64748b">CS 204 • Confidence logs &amp; downloadable reports</text>
+
+    <rect x="572" y="38" width="210" height="48" rx="24" fill="#f8faff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="600" cy="62" r="7" fill="none" stroke="#94a3b8" stroke-width="2.2"/>
+    <line x1="605" y1="67" x2="610" y2="72" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="622" y="67" font-size="14" fill="#94a3b8">Search student…</text>
+
+    <rect x="798" y="38" width="164" height="48" rx="24" fill="#5865F2"/>
+    <path d="M826 55 V66 M821 61 L826 66 L831 61 M820 71 H832" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="848" y="67" font-size="15" font-weight="700" fill="#ffffff">Export CSV</text>
+
+    <!-- Table Header -->
+    <rect x="48" y="122" width="914" height="46" rx="14" fill="#f1f5f9"/>
+    <text x="74" y="151" font-size="13" font-weight="700" fill="#64748b">STUDENT</text>
+    <text x="340" y="151" font-size="13" font-weight="700" fill="#64748b">METHOD</text>
+    <text x="530" y="151" font-size="13" font-weight="700" fill="#64748b">CONFIDENCE SCORE</text>
+    <text x="835" y="151" font-size="13" font-weight="700" fill="#64748b">STATUS</text>
+
+    <!-- Row 1 -->
+    <g transform="translate(48, 184)">
+      <circle cx="32" cy="30" r="20" fill="#5865F2" opacity="0.16"/>
+      <text x="32" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="#5865F2">S1</text>
+      <text x="68" y="35" font-size="16" font-weight="600" fill="#1e293b">Roll No. 101</text>
+      <rect x="292" y="14" width="110" height="32" rx="16" fill="#5865F2" opacity="0.1"/>
+      <text x="347" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#5865F2">Face ID</text>
+      <rect x="482" y="24" width="180" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="482" y="24" width="174" height="12" rx="6" fill="#4BB786"/>
+      <text x="676" y="35" font-size="14" font-weight="700" fill="#1e293b">98%</text>
+      <rect x="772" y="12" width="118" height="36" rx="18" fill="#4BB786" opacity="0.15"/>
+      <text x="831" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">✓ Present</text>
+      <line x1="0" y1="68" x2="914" y2="68" stroke="#f1f5f9" stroke-width="2"/>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(48, 260)">
+      <circle cx="32" cy="30" r="20" fill="#7c4dff" opacity="0.16"/>
+      <text x="32" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="#7c4dff">S2</text>
+      <text x="68" y="35" font-size="16" font-weight="600" fill="#1e293b">Roll No. 102</text>
+      <rect x="292" y="14" width="110" height="32" rx="16" fill="#7c4dff" opacity="0.1"/>
+      <text x="347" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#7c4dff">Voice ID</text>
+      <rect x="482" y="24" width="180" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="482" y="24" width="166" height="12" rx="6" fill="#4BB786"/>
+      <text x="676" y="35" font-size="14" font-weight="700" fill="#1e293b">95%</text>
+      <rect x="772" y="12" width="118" height="36" rx="18" fill="#4BB786" opacity="0.15"/>
+      <text x="831" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">✓ Present</text>
+      <line x1="0" y1="68" x2="914" y2="68" stroke="#f1f5f9" stroke-width="2"/>
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(48, 336)">
+      <circle cx="32" cy="30" r="20" fill="#EB459E" opacity="0.16"/>
+      <text x="32" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="#EB459E">S3</text>
+      <text x="68" y="35" font-size="16" font-weight="600" fill="#1e293b">Roll No. 103</text>
+      <rect x="292" y="14" width="110" height="32" rx="16" fill="#f1f5f9"/>
+      <text x="347" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#64748b">Unmatched</text>
+      <rect x="482" y="24" width="180" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="482" y="24" width="28" height="12" rx="6" fill="#EB459E"/>
+      <text x="676" y="35" font-size="14" font-weight="700" fill="#64748b">—</text>
+      <rect x="772" y="12" width="118" height="36" rx="18" fill="#EB459E" opacity="0.14"/>
+      <text x="831" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#be185d">• Absent</text>
+      <line x1="0" y1="68" x2="914" y2="68" stroke="#f1f5f9" stroke-width="2"/>
+    </g>
+
+    <!-- Row 4 -->
+    <g transform="translate(48, 412)">
+      <circle cx="32" cy="30" r="20" fill="#4BB786" opacity="0.16"/>
+      <text x="32" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="#15803d">S4</text>
+      <text x="68" y="35" font-size="16" font-weight="600" fill="#1e293b">Roll No. 104</text>
+      <rect x="292" y="14" width="110" height="32" rx="16" fill="#5865F2" opacity="0.1"/>
+      <text x="347" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#5865F2">Face ID</text>
+      <rect x="482" y="24" width="180" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="482" y="24" width="176" height="12" rx="6" fill="#4BB786"/>
+      <text x="676" y="35" font-size="14" font-weight="700" fill="#1e293b">99%</text>
+      <rect x="772" y="12" width="118" height="36" rx="18" fill="#4BB786" opacity="0.15"/>
+      <text x="831" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">✓ Present</text>
+      <line x1="0" y1="68" x2="914" y2="68" stroke="#f1f5f9" stroke-width="2"/>
+    </g>
+
+    <!-- Row 5 -->
+    <g transform="translate(48, 488)">
+      <circle cx="32" cy="30" r="20" fill="#5865F2" opacity="0.16"/>
+      <text x="32" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="#5865F2">S5</text>
+      <text x="68" y="35" font-size="16" font-weight="600" fill="#1e293b">Roll No. 105</text>
+      <rect x="292" y="14" width="110" height="32" rx="16" fill="#7c4dff" opacity="0.1"/>
+      <text x="347" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#7c4dff">Voice ID</text>
+      <rect x="482" y="24" width="180" height="12" rx="6" fill="#e2e8f0"/>
+      <rect x="482" y="24" width="169" height="12" rx="6" fill="#4BB786"/>
+      <text x="676" y="35" font-size="14" font-weight="700" fill="#1e293b">97%</text>
+      <rect x="772" y="12" width="118" height="36" rx="18" fill="#4BB786" opacity="0.15"/>
+      <text x="831" y="35" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">✓ Present</text>
+    </g>
+  </g>
+
+  <!-- Floating Mini Trend Card -->
+  <g transform="translate(815, 575)" filter="url(#miniShadow)">
+    <rect width="310" height="150" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="24" y="36" font-size="13" font-weight="700" fill="#64748b">MONTHLY TREND</text>
+    <text x="24" y="64" font-size="28" font-weight="800" fill="#1e293b">94.6%</text>
+    <rect x="130" y="42" width="76" height="26" rx="13" fill="#4BB786" opacity="0.15"/>
+    <text x="168" y="59" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">↑ +4.2%</text>
+    <path d="M24 128 L72 110 L120 116 L172 92 L224 98 L282 72 L282 132 L24 132 Z" fill="url(#chartArea)"/>
+    <path d="M24 128 L72 110 L120 116 L172 92 L224 98 L282 72" fill="none" stroke="#4BB786" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="282" cy="72" r="5" fill="#4BB786" stroke="#ffffff" stroke-width="2.5"/>
+  </g>
+</svg>

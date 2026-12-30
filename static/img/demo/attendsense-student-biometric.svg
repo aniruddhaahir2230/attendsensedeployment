@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Outfit, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+    <linearGradient id="voiceGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c4dff"/>
+      <stop offset="100%" stop-color="#EB459E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#3b49df" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="150" cy="150" r="140" fill="#5865F2" opacity="0.06"/>
+  <circle cx="1050" cy="640" r="150" fill="#EB459E" opacity="0.06"/>
+
+  <!-- Section Mini Title -->
+  <text x="600" y="96" text-anchor="middle" font-size="26" font-weight="800" fill="#1e293b">One-Time Biometric Setup</text>
+  <text x="600" y="128" text-anchor="middle" font-size="16" fill="#64748b">Register FaceID &amp; VoiceID once for instant attendance all semester</text>
+
+  <!-- Left Card: FaceID -->
+  <g transform="translate(125, 175)" filter="url(#cardShadow)">
+    <rect width="430" height="515" rx="36" fill="#ffffff"/>
+    <rect x="135" y="34" width="160" height="36" rx="18" fill="#5865F2" opacity="0.12"/>
+    <text x="215" y="57" text-anchor="middle" font-size="14" font-weight="700" fill="#5865F2">FACE BIOMETRICS</text>
+
+    <!-- Face Scan Visual -->
+    <g transform="translate(215, 222)">
+      <circle r="110" fill="#f0f4ff"/>
+      <path d="M-84 -32 V-66 C-84 -76 -76 -84 -66 -84 H-32 M32 -84 H66 C76 -84 84 -76 84 -66 V-32 M-84 32 V66 C-84 76 -76 84 -66 84 H-32 M32 84 H66 C76 84 84 76 84 66 V32" fill="none" stroke="url(#faceGrad)" stroke-width="7" stroke-linecap="round"/>
+      <!-- Minimalist Face Mesh -->
+      <ellipse cx="0" cy="0" rx="46" ry="56" fill="none" stroke="#5865F2" stroke-width="3.5"/>
+      <circle cx="-18" cy="-12" r="5" fill="#5865F2"/>
+      <circle cx="18" cy="-12" r="5" fill="#5865F2"/>
+      <path d="M0 -8 V10" fill="none" stroke="#7c4dff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-16 24 Q0 36 16 24" fill="none" stroke="#5865F2" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="-68" y1="0" x2="68" y2="0" stroke="#7c4dff" stroke-width="2.5" opacity="0.5"/>
+      <circle cx="0" cy="0" r="2" fill="#EB459E"/>
+    </g>
+
+    <text x="215" y="378" text-anchor="middle" font-size="24" font-weight="800" fill="#1e293b">FaceID Enrolled</text>
+    <text x="215" y="408" text-anchor="middle" font-size="14" fill="#64748b">128-D neural face embedding saved</text>
+
+    <rect x="85" y="438" width="260" height="46" rx="23" fill="#4BB786" opacity="0.14"/>
+    <circle cx="122" cy="461" r="13" fill="#4BB786"/>
+    <path d="M116.5 461 L120.5 465 L127.5 457" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="225" y="467" text-anchor="middle" font-size="15" font-weight="700" fill="#15803d">Verified &amp; Encrypted</text>
+  </g>
+
+  <!-- Right Card: VoiceID -->
+  <g transform="translate(645, 175)" filter="url(#cardShadow)">
+    <rect width="430" height="515" rx="36" fill="#ffffff"/>
+    <rect x="132" y="34" width="166" height="36" rx="18" fill="#EB459E" opacity="0.12"/>
+    <text x="215" y="57" text-anchor="middle" font-size="14" font-weight="700" fill="#be185d">VOICE BIOMETRICS</text>
+
+    <!-- Voice Scan Visual -->
+    <g transform="translate(215, 222)">
+      <circle r="110" fill="#fdf2f8"/>
+      <circle r="76" fill="url(#voiceGrad)" opacity="0.12"/>
+      <!-- Waveform Bars -->
+      <g fill="url(#voiceGrad)">
+        <rect x="-78" y="-14" width="10" height="28" rx="5"/>
+        <rect x="-60" y="-36" width="10" height="72" rx="5"/>
+        <rect x="-42" y="-54" width="10" height="108" rx="5"/>
+        <rect x="-24" y="-28" width="10" height="56" rx="5"/>
+        <rect x="-5" y="-66" width="10" height="132" rx="5"/>
+        <rect x="14" y="-32" width="10" height="64" rx="5"/>
+        <rect x="32" y="-52" width="10" height="104" rx="5"/>
+        <rect x="50" y="-30" width="10" height="60" rx="5"/>
+        <rect x="68" y="-14" width="10" height="28" rx="5"/>
+      </g>
+    </g>
+
+    <text x="215" y="378" text-anchor="middle" font-size="24" font-weight="800" fill="#1e293b">VoiceID Enrolled</text>
+    <text x="215" y="408" text-anchor="middle" font-size="14" fill="#64748b">Unique acoustic voiceprint stored</text>
+
+    <rect x="85" y="438" width="260" height="46" rx="23" fill="#4BB786" opacity="0.14"/>
+    <circle cx="122" cy="461" r="13" fill="#4BB786"/>
+    <path d="M116.5 461 L120.5 465 L127.5 457" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="225" y="467" text-anchor="middle" font-size="15" font-weight="700" fill="#15803d">Verified &amp; Encrypted</text>
+  </g>
+
+  <!-- Center Linking Badge -->
+  <g transform="translate(600, 432)">
+    <circle r="36" fill="#ffffff" filter="url(#cardShadow)"/>
+    <circle r="27" fill="#4BB786"/>
+    <path d="M-11 0 L-3 8 L12 -8" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

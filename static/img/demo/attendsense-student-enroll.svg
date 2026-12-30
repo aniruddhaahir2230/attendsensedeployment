@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Outfit, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4ff"/>
+      <stop offset="100%" stop-color="#e5ecff"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#7c4dff"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#3b49df" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="160" cy="640" r="160" fill="#5865F2" opacity="0.06"/>
+  <circle cx="1050" cy="140" r="140" fill="#EB459E" opacity="0.07"/>
+
+  <!-- Left QR Card -->
+  <g transform="translate(135, 165)" filter="url(#cardShadow)">
+    <rect width="380" height="470" rx="36" fill="#ffffff"/>
+    <text x="190" y="56" text-anchor="middle" font-size="22" font-weight="800" fill="#1e293b">Course QR Code</text>
+    <text x="190" y="84" text-anchor="middle" font-size="14" fill="#64748b">Scan to join instantly</text>
+
+    <!-- Stylized Crisp QR Pattern -->
+    <g transform="translate(65, 114)">
+      <rect width="250" height="250" rx="24" fill="#f8faff" stroke="#5865F2" stroke-width="3"/>
+      <!-- Corner Finders -->
+      <rect x="26" y="26" width="58" height="58" rx="10" fill="none" stroke="#1e293b" stroke-width="8"/>
+      <rect x="42" y="42" width="26" height="26" rx="5" fill="#5865F2"/>
+      <rect x="166" y="26" width="58" height="58" rx="10" fill="none" stroke="#1e293b" stroke-width="8"/>
+      <rect x="182" y="42" width="26" height="26" rx="5" fill="#5865F2"/>
+      <rect x="26" y="166" width="58" height="58" rx="10" fill="none" stroke="#1e293b" stroke-width="8"/>
+      <rect x="42" y="182" width="26" height="26" rx="5" fill="#5865F2"/>
+      <!-- Data Modules -->
+      <g fill="#1e293b">
+        <rect x="104" y="28" width="16" height="16" rx="4"/><rect x="128" y="28" width="16" height="16" rx="4"/>
+        <rect x="104" y="52" width="16" height="16" rx="4"/><rect x="128" y="76" width="16" height="16" rx="4"/>
+        <rect x="28" y="104" width="16" height="16" rx="4"/><rect x="52" y="104" width="16" height="16" rx="4"/>
+        <rect x="76" y="104" width="16" height="16" rx="4"/><rect x="104" y="104" width="40" height="40" rx="10" fill="#7c4dff"/>
+        <rect x="156" y="104" width="16" height="16" rx="4"/><rect x="182" y="104" width="16" height="16" rx="4"/>
+        <rect x="206" y="104" width="16" height="16" rx="4"/><rect x="52" y="128" width="16" height="16" rx="4"/>
+        <rect x="156" y="128" width="16" height="16" rx="4"/><rect x="206" y="128" width="16" height="16" rx="4"/>
+        <rect x="104" y="166" width="16" height="16" rx="4"/><rect x="128" y="166" width="16" height="16" rx="4"/>
+        <rect x="156" y="166" width="38" height="16" rx="4"/><rect x="206" y="166" width="16" height="40" rx="4"/>
+        <rect x="128" y="190" width="16" height="32" rx="4"/><rect x="166" y="198" width="24" height="24" rx="5" fill="#4BB786"/>
+      </g>
+    </g>
+
+    <rect x="78" y="394" width="224" height="42" rx="21" fill="#f1f5f9"/>
+    <text x="190" y="420" text-anchor="middle" font-size="14" font-weight="700" fill="#5865F2">attendsense.app/join/CS101</text>
+  </g>
+
+  <!-- Dotted Connecting Arc -->
+  <path d="M525 385 Q615 315 695 365" fill="none" stroke="#5865F2" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <circle cx="612" cy="340" r="22" fill="#4BB786" stroke="#ffffff" stroke-width="4"/>
+  <path d="M603 340 L609 346 L621 333" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Tilted Smartphone Frame -->
+  <g transform="translate(715, 115) rotate(4)" filter="url(#cardShadow)">
+    <rect width="310" height="560" rx="46" fill="#0f172a"/>
+    <rect x="14" y="14" width="282" height="532" rx="36" fill="url(#phoneScreen)"/>
+    <!-- Notch -->
+    <rect x="108" y="24" width="94" height="22" rx="11" fill="#0f172a"/>
+
+    <!-- Phone Content -->
+    <text x="155" y="96" text-anchor="middle" font-size="20" font-weight="800" fill="#ffffff">AttendSense</text>
+    <text x="155" y="120" text-anchor="middle" font-size="13" fill="#e0e7ff">Student Instant Enrollment</text>
+
+    <!-- Success Card -->
+    <rect x="34" y="158" width="242" height="270" rx="28" fill="#ffffff"/>
+    <circle cx="155" cy="236" r="46" fill="#4BB786" opacity="0.14"/>
+    <circle cx="155" cy="236" r="34" fill="#4BB786"/>
+    <path d="M140 236 L151 247 L171 225" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="155" y="314" text-anchor="middle" font-size="22" font-weight="800" fill="#1e293b">Enrolled!</text>
+    <text x="155" y="342" text-anchor="middle" font-size="14" fill="#64748b">CS 101 • Intro to AI</text>
+    <rect x="64" y="366" width="182" height="38" rx="19" fill="#5865F2"/>
+    <text x="155" y="390" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Continue to Setup</text>
+
+    <!-- Scan Laser Bar Hint -->
+    <rect x="44" y="468" width="222" height="44" rx="22" fill="#ffffff" opacity="0.18"/>
+    <text x="155" y="495" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">No forms required</text>
+  </g>
+</svg>

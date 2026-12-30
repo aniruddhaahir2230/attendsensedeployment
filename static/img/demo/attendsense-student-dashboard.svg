@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Outfit, 'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4ff"/>
+      <stop offset="100%" stop-color="#e8edff"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5865F2"/>
+      <stop offset="100%" stop-color="#4BB786"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#3b49df" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="150" cy="160" r="140" fill="#4BB786" opacity="0.06"/>
+  <circle cx="1060" cy="640" r="160" fill="#5865F2" opacity="0.07"/>
+
+  <!-- Main Dashboard Card -->
+  <g transform="translate(100, 80)" filter="url(#cardShadow)">
+    <rect width="1000" height="640" rx="36" fill="#ffffff"/>
+
+    <!-- Top Bar -->
+    <text x="52" y="64" font-size="26" font-weight="800" fill="#1e293b">My Attendance Dashboard</text>
+    <text x="52" y="92" font-size="15" fill="#64748b">AttendSense Student Portal • Real-time Updates</text>
+    <rect x="780" y="38" width="168" height="44" rx="22" fill="#4BB786" opacity="0.14"/>
+    <text x="864" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#15803d">Good Standing</text>
+
+    <!-- Left Donut Card -->
+    <rect x="52" y="130" width="380" height="456" rx="28" fill="#f8faff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="242" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#64748b">OVERALL ATTENDANCE</text>
+
+    <!-- Donut Chart -->
+    <g transform="translate(242, 316)">
+      <circle r="102" fill="none" stroke="#e2e8f0" stroke-width="26"/>
+      <!-- 92% of circumference (2 * pi * 102 = 640.88) -> 589.6 -->
+      <circle r="102" fill="none" stroke="url(#ringGrad)" stroke-width="26" stroke-linecap="round"
+              stroke-dasharray="589.6 640.88" transform="rotate(-90)"/>
+      <text y="12" text-anchor="middle" font-size="52" font-weight="800" fill="#1e293b">92%</text>
+      <text y="42" text-anchor="middle" font-size="15" font-weight="600" fill="#4BB786">46 / 50 Classes</text>
+    </g>
+
+    <!-- 7 Day Dots -->
+    <g transform="translate(96, 496)">
+      <text x="146" y="-12" text-anchor="middle" font-size="12" font-weight="700" fill="#94a3b8">THIS WEEK</text>
+      <circle cx="14" cy="20" r="14" fill="#4BB786"/><text x="14" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">M</text>
+      <circle cx="58" cy="20" r="14" fill="#4BB786"/><text x="58" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">T</text>
+      <circle cx="102" cy="20" r="14" fill="#4BB786"/><text x="102" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">W</text>
+      <circle cx="146" cy="20" r="14" fill="#EB459E"/><text x="146" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">T</text>
+      <circle cx="190" cy="20" r="14" fill="#4BB786"/><text x="190" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">F</text>
+      <circle cx="234" cy="20" r="14" fill="#e2e8f0"/><text x="234" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#94a3b8">S</text>
+      <circle cx="278" cy="20" r="14" fill="#e2e8f0"/><text x="278" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#94a3b8">S</text>
+    </g>
+
+    <!-- Right Subject Cards -->
+    <g transform="translate(466, 130)">
+      <!-- Subject 1 -->
+      <rect width="482" height="136" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+      <rect x="24" y="26" width="58" height="58" rx="18" fill="#5865F2" opacity="0.14"/>
+      <text x="53" y="62" text-anchor="middle" font-size="22" font-weight="800" fill="#5865F2">AI</text>
+      <text x="100" y="48" font-size="19" font-weight="700" fill="#1e293b">Machine Learning</text>
+      <text x="100" y="72" font-size="14" fill="#64748b">CS 301 • 19 / 20 attended</text>
+      <text x="454" y="54" text-anchor="end" font-size="22" font-weight="800" fill="#4BB786">95%</text>
+      <rect x="24" y="102" width="434" height="12" rx="6" fill="#f1f5f9"/>
+      <rect x="24" y="102" width="412" height="12" rx="6" fill="#5865F2"/>
+
+      <!-- Subject 2 -->
+      <g transform="translate(0, 160)">
+        <rect width="482" height="136" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+        <rect x="24" y="26" width="58" height="58" rx="18" fill="#7c4dff" opacity="0.14"/>
+        <text x="53" y="62" text-anchor="middle" font-size="22" font-weight="800" fill="#7c4dff">DS</text>
+        <text x="100" y="48" font-size="19" font-weight="700" fill="#1e293b">Data Structures</text>
+        <text x="100" y="72" font-size="14" fill="#64748b">CS 204 • 14 / 15 attended</text>
+        <text x="454" y="54" text-anchor="end" font-size="22" font-weight="800" fill="#4BB786">93%</text>
+        <rect x="24" y="102" width="434" height="12" rx="6" fill="#f1f5f9"/>
+        <rect x="24" y="102" width="403" height="12" rx="6" fill="#7c4dff"/>
+      </g>
+
+      <!-- Subject 3 -->
+      <g transform="translate(0, 320)">
+        <rect width="482" height="136" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+        <rect x="24" y="26" width="58" height="58" rx="18" fill="#EB459E" opacity="0.14"/>
+        <text x="53" y="62" text-anchor="middle" font-size="22" font-weight="800" fill="#EB459E">CV</text>
+        <text x="100" y="48" font-size="19" font-weight="700" fill="#1e293b">Computer Vision</text>
+        <text x="100" y="72" font-size="14" fill="#64748b">CS 402 • 13 / 15 attended</text>
+        <text x="454" y="54" text-anchor="end" font-size="22" font-weight="800" fill="#EB459E">87%</text>
+        <rect x="24" y="102" width="434" height="12" rx="6" fill="#f1f5f9"/>
+        <rect x="24" y="102" width="377" height="12" rx="6" fill="#EB459E"/>
+      </g>
+    </g>
+  </g>
+</svg>
